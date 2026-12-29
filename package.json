@@ -1,0 +1,13 @@
+{
+  "name": "lo-xoay-rubik",
+  "version": "2.2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "2.6.0",
+    "@webxr-input-profiles/assets": "1.0.20",
+    "three": "0.128.0"
+  }
+}

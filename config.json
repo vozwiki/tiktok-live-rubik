@@ -1,0 +1,24 @@
+{
+  "host": "lvh.me",
+  "port": 3000,
+  "username": "",
+  "toiDaMoiLanTang": 5,
+  "ttsUrl": "http://127.0.0.1:8000/v1/audio/speech",
+  "ttsVoice": "Hải Đăng",
+  "qua": {
+    "Rose": 3,
+    "Finger Heart": 4,
+    "Doughnut": 5,
+    "Confetti": 6,
+    "Money Gun": 7,
+    "Galaxy": 9
+  },
+  "iconQua": {
+    "Rose": "0.webp",
+    "Finger Heart": "9.webp",
+    "Doughnut": "10.webp",
+    "Confetti": "14.webp",
+    "Money Gun": "4.webp",
+    "Galaxy": "24.webp"
+  }
+}
